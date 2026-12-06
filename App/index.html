@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <div>
+          <p class="eyebrow" id="today-label"></p>
+          <h1>My Tasks</h1>
+        </div>
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Toggle dark mode">
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.2 15.1A8.6 8.6 0 0 1 8.9 3.8 8.6 8.6 0 1 0 20.2 15.1Z" />
+          </svg>
+        </button>
+      </header>
+
+      <form class="task-form" id="task-form">
+        <label class="sr-only" for="task-input">Add a task</label>
+        <input id="task-input" type="text" placeholder="Add a new task..." autocomplete="off" />
+        <button type="submit" class="add-button" aria-label="Add task">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 5v14M5 12h14" />
+          </svg>
+        </button>
+      </form>
+
+      <section class="tasks-section" aria-labelledby="task-count">
+        <div class="section-heading">
+          <h2 id="task-count">Today's Tasks</h2>
+          <span id="remaining-count"></span>
+        </div>
+        <ul class="task-list" id="task-list"></ul>
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m5 12 4 4L19 6" />
+            </svg>
+          </div>
+          <p>You're all caught up!</p>
+        </div>
+      </section>
+    </main>
+
+    <template id="task-template">
+      <li class="task-item">
+        <button class="check-button" type="button" aria-label="Mark task complete">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m6 12 4 4 8-8" />
+          </svg>
+        </button>
+        <span class="task-text"></span>
+        <button class="delete-button" type="button" aria-label="Delete task">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h16M9 7V4h6v3M8 7l1 13h6l1-13M10 11v5M14 11v5" />
+          </svg>
+        </button>
+      </li>
+    </template>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
