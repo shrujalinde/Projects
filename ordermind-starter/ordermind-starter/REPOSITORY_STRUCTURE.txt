@@ -1,0 +1,24 @@
+ORDERMIND repository map
+
+Root files
+  package.json              Dependencies and scripts
+  .env.example              Safe environment-variable template
+  README.md                 Main project documentation
+  PROJECT_PLAN.md           Build sequence and completion tracking
+
+Main directories
+  src/app/                  Frontend routes and backend API endpoints
+  src/components/           Shared visual components
+  src/features/             Manufacturing domain logic and types
+  src/lib/                  Supabase, Gemini and general utilities
+  src/types/                Shared TypeScript types
+  supabase/migrations/      SQL schema and row-level security policies
+  tests/                    Unit tests for business rules
+  docs/                     Architecture, data model and demo documentation
+  public/                   Lightweight SVG branding and diagrams
+
+Frontend = src/app/(workspace) + src/components
+Backend/API = src/app/api + src/lib infrastructure adapters
+Business logic = src/features
+Database = supabase/migrations
+Tests = tests

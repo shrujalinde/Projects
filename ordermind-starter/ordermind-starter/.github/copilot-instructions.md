@@ -1,0 +1,1 @@
+Follow the repository rules in `/AGENTS.md`. Keep UI, API/infrastructure and domain logic separated. Do not put calculations in components. Do not expose secrets. Add tests for business logic and clearly label illustrative data. Avoid creating features that only look functional.

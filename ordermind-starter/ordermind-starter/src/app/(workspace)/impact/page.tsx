@@ -1,0 +1,4 @@
+import { Network } from "lucide-react";
+import Image from "next/image";
+import { PageHeading } from "@/components/ui/page-heading";
+export default function ImpactPage() { return <div className="space-y-7"><PageHeading title="Order impact graph" description="Trace how a supplier or material disruption propagates through shared batches into customer orders."/><div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"><div className="mb-4 flex items-center gap-2"><Network size={18} className="text-blue-700"/><h2 className="font-semibold text-slate-900">Impact propagation architecture</h2></div><Image src="/diagrams/order-impact-flow.svg" alt="Order impact propagation from supplier event to decision" width={1040} height={330} className="h-auto w-full"/><p className="mt-3 text-xs text-slate-500">Illustrative workflow diagram. The interactive, database-backed graph is a planned feature.</p></div></div>; }
